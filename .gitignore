@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Antigravity IDE & local agent folders
+.antigravity/
+antigravity/
+.agent/
+.gemini/
+.aistudio/
+.playwright-cli/
+

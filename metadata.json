@@ -1,0 +1,6 @@
+{
+  "name": "FlowTask — Project Management Admin Dashboard",
+  "description": "Complete SaaS project management admin panel with KPI analytics, project progress tracking, team presence, calendar scheduling, Kanban board, time tracking, reports, clients, documents, and autonomous Deep Research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
